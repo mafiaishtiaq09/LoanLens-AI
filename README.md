@@ -1,12 +1,5 @@
 <div align="center">
 
-<!-- ==================================================================== -->
-<!-- LOANLENS AI PROJECT BANNER                                          -->
-<!-- Replace the placeholder below with an actual branded banner image. -->
-<!-- ==================================================================== -->
-
-<img src="screenshots/banner.png" alt="LoanLens AI Banner" width="100%" />
-
 # 🏦 LoanLens AI
 
 **Bank Loan Analytics Dashboard**
@@ -122,8 +115,8 @@ LoanLens_AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/LoanLens_AI.git
-cd LoanLens_AI
+git clone https://github.com/mafiaishtiaq09/LoanLens-AI.git
+cd LoanLens-AI
 ```
 
 ### 2. Create and activate a virtual environment
@@ -171,37 +164,6 @@ The dashboard will open automatically in your browser at:
 2. **Explore** the KPI cards and interactive charts.
 3. **Read** the automatically generated business insights.
 4. **Export** the current view as a **PDF** or **Excel** report from the bottom section.
-
----
-
-## 📸 Screenshots
-
-> Add screenshots of the running dashboard to the `screenshots/` folder and
-> reference them below. Example:
-
-<div align="center">
-
-| KPI Dashboard | Visual Analytics |
-|---------------|------------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Charts](screenshots/charts.png) |
-
-| Business Insights | Report Export |
-|-------------------|---------------|
-| ![Insights](screenshots/insights.png) | ![Export](screenshots/export.png) |
-
-</div>
-
----
-
-## 🎬 Live Demo
-
-> Add a link to your deployed application (e.g. Streamlit Cloud) here.
-
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app.streamlit.app)
-
-```text
-Live demo URL: https://your-app.streamlit.app
-```
 
 ---
 
