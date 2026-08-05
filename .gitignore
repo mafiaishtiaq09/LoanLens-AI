@@ -1,0 +1,99 @@
+# -----------------------------------------------------------------------------
+# LoanLens AI - .gitignore
+# -----------------------------------------------------------------------------
+
+# ==============================( Python )=====================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ==============================( Environments )================================
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ==============================( IDE / Editors )==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ==============================( OS files )===================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================( Jupyter )====================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==============================( Streamlit )==================================
+# Ignore only the real secrets file - never commit it.
+.streamlit/secrets.toml
+
+# Keep the config and example secrets tracked (needed for Streamlit Cloud):
+#   .streamlit/config.toml
+#   .streamlit/secrets.toml.example
+
+# ==============================( Models )=====================================
+# Trained machine-learning models
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# ==============================( Data )=======================================
+# Keep the raw source data, ignore generated artefacts
+data/processed/*.csv
+!data/processed/.gitkeep
+data/external/*
+
+# Logs
+*.log
+
+# Keep raw data tracked (if you want to push the sample dataset)
+# Uncomment the next line to ignore the raw dataset instead:
+# data/raw/*.csv
+
+# ==============================( Personal / Media )===========================
+# Personal screen recordings and screenshots at the repo root
+# (not part of the project - do not push to a public repository)
+*.mp4
+Screenshot*.png

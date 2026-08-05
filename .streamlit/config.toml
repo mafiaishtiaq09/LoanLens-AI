@@ -1,0 +1,43 @@
+# =============================================================================
+# LoanLens AI - Streamlit Configuration
+# =============================================================================
+# This file centralises the application theme and runtime behaviour for
+# both local development and Streamlit Cloud deployments.
+# =============================================================================
+
+[theme]
+# Brand colours matching the LoanLens AI identity.
+primaryColor = "#1F4E79"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FA"
+textColor = "#1A1A2E"
+font = "sans serif"
+
+[server]
+# Enable headless mode for cloud/CI deployments.
+headless = true
+
+# Streamlit Cloud may override the port; favicon/theme are server-agnostic.
+maxUploadSize = 200
+
+# Keep XSRF (CSRF) protection enabled for secure cloud deployments.
+# NOTE: do NOT set enableCORS=false here — it conflicts with XSRF
+# protection and Streamlit would silently override it.
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+# =============================================================================
+# Performance & caching
+# =============================================================================
+[runner]
+# Disable the default magic command parsing for predictable behaviour.
+magicEnabled = false
+
+# Cache introspection help for faster development.
+fastReruns = true
+
+[client]
+# Show the "Run" button always (useful for cloud deployments).
+toolbarMode = "auto"
