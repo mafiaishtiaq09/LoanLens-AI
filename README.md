@@ -167,6 +167,37 @@ The dashboard will open automatically in your browser at:
 
 ---
 
+## 📸 Screenshots
+
+> Add screenshots of the running dashboard to the `screenshots/` folder and
+> reference them below. Example:
+
+<div align="center">
+
+| KPI Dashboard | Visual Analytics |
+|---------------|------------------|
+| ![Dashboard](screenshots/dashboard.png) | ![Charts](screenshots/charts.png) |
+
+| Business Insights | Report Export |
+|-------------------|---------------|
+| ![Insights](screenshots/insights.png) | ![Export](screenshots/export.png) |
+
+</div>
+
+---
+
+## 🎬 Live Demo
+
+> Add a link to your deployed application (e.g. Streamlit Cloud) here.
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app.streamlit.app)
+
+```text
+Live demo URL: https://your-app.streamlit.app
+```
+
+---
+
 ## 🗺️ Future Improvements
 
 - 🗄️ **Database integration** — persist cleaned data to a local/cloud DB
