@@ -74,6 +74,13 @@ with st.sidebar:
     st.title(f"{APP_ICON} {APP_TITLE}")
     st.caption(APP_SUBTITLE)
 
+    # --- Live Demo Link -------------------------------------------
+    st.markdown(
+        "#### 🌐 Live Demo\n"
+        "[https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app]"
+        "(https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)"
+    )
+
     st.markdown("---")
 
     if clean_df is None:
@@ -373,6 +380,10 @@ with export_cols[1]:
 # Footer
 # ----------------------------------------------------------------------
 st.markdown("---")
+st.markdown(
+    "### 🌐 Live Demo\n"
+    "**https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app**"
+)
 st.caption(
     "LoanLens AI · Built with Streamlit & Plotly · "
     f"Showing {filtered_df.shape[0]:,} of {clean_df.shape[0]:,} records"
