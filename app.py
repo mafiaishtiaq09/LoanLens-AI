@@ -77,8 +77,8 @@ with st.sidebar:
     # --- Live Demo Link -------------------------------------------
     st.markdown(
         "#### 🌐 Live Demo\n"
-        "[https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app]"
-        "(https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)"
+        "[https://loanlens-ai.streamlit.app]"
+        "(https://loanlens-ai.streamlit.app)"
     )
 
     st.markdown("---")
@@ -382,7 +382,7 @@ with export_cols[1]:
 st.markdown("---")
 st.markdown(
     "### 🌐 Live Demo\n"
-    "**https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app**"
+    "**https://loanlens-ai.streamlit.app**"
 )
 st.caption(
     "LoanLens AI · Built with Streamlit & Plotly · "

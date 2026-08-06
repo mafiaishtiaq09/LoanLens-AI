@@ -14,13 +14,13 @@
 [![Tests](https://img.shields.io/badge/tests-29%20passed-brightgreen)](tests/)
 
 <!-- Live Demo Button -->
-<a href="https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app">
+<a href="https://loanlens-ai.streamlit.app">
   <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg"
        alt="Open in Streamlit"
        width="200" />
 </a>
 
-**⬆️ Live Demo URL:** [https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app](https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)
+**⬆️ Live Demo URL:** [https://loanlens-ai.streamlit.app](https://loanlens-ai.streamlit.app)
 
 An intelligent, production-quality analytics dashboard for exploring and
 understanding bank loan data — with a clean, modular pipeline for loading,
@@ -264,10 +264,10 @@ python -m streamlit run app.py
 
 The app is live on **Streamlit Community Cloud**.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loanlens-ai.streamlit.app)
 
 ```text
-Live demo URL: https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app
+Live demo URL: https://loanlens-ai.streamlit.app
 ```
 
 ---
