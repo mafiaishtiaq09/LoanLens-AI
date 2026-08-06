@@ -13,15 +13,14 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Tests](https://img.shields.io/badge/tests-29%20passed-brightgreen)](tests/)
 
-<!-- Live Demo Button -- Update after deployment -->
-<a href="https://loanlens-ai.streamlit.app/">
+<!-- Live Demo Button -->
+<a href="https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app">
   <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg"
        alt="Open in Streamlit"
        width="200" />
 </a>
 
-**⬆️ Live Demo URL:** _Update after deployment_ — this link activates once the
-app is deployed to Streamlit Community Cloud.
+**⬆️ Live Demo URL:** [https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app](https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)
 
 An intelligent, production-quality analytics dashboard for exploring and
 understanding bank loan data — with a clean, modular pipeline for loading,
@@ -263,14 +262,12 @@ python -m streamlit run app.py
 
 ## 🌐 Live Demo
 
-> **Update after deployment.** The app is not yet deployed to Streamlit
-> Community Cloud. Once deployed, replace the placeholder link below with the
-> actual deployed URL.
+The app is live on **Streamlit Community Cloud**.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loanlens-ai.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app)
 
 ```text
-Live demo URL: _Update after deployment_
+Live demo URL: https://loanlens-ai-hahu8et9mwftjuknzmyxaq.streamlit.app
 ```
 
 ---
